@@ -648,4 +648,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/PoojithaJagadam/LeetCode/tree/master/0295-find-median-from-data-stream) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/PoojithaJagadam/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
