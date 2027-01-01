@@ -3,14 +3,11 @@
 
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
-        int l = 1, h= n;
-      
+        int l = 1, h= n;      
         while(l<=h) {
-            int mid = l+(h-l) /2;
-                
+            int mid = l+(h-l) /2;              
             if(isBadVersion(mid)) {
                 h = mid -1;
-                // System.out.println(l);
             }
             else
                 l = mid +1;
